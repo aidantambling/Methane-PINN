@@ -1,0 +1,144 @@
+{
+  "test_points": 320000,
+  "test_grid": "3201 x 6401; every eighth odd time and spatial node; no training or validation points",
+  "overall": {
+    "temperature_K": {
+      "rmse": 8.439134156357095,
+      "mae": 4.706118145146148,
+      "max_absolute_error": 199.1873030833176
+    },
+    "methane_fraction": {
+      "rmse": 0.0029711326563111227,
+      "mae": 0.0002998091031774101,
+      "max_absolute_error": 0.12486263589098834
+    }
+  },
+  "reaction_front": {
+    "temperature_K": {
+      "rmse": 22.505135531911304,
+      "mae": 13.888399047416272,
+      "max_absolute_error": 199.1873030833176
+    },
+    "methane_fraction": {
+      "rmse": 0.023669754904998622,
+      "mae": 0.016885947167412926,
+      "max_absolute_error": 0.12486263589098834
+    }
+  },
+  "range": {
+    "temperature_K": [
+      285.77029768291067,
+      2806.0198900162163
+    ],
+    "methane_fraction": [
+      3.4183934971302084e-287,
+      0.9999999999979823
+    ]
+  },
+  "by_time_seconds": {
+    "1.5625e-06": {
+      "temperature_K": {
+        "rmse": 0.17880000467169577,
+        "mae": 0.11223317718131452,
+        "max_absolute_error": 0.5080819342458653
+      },
+      "methane_fraction": {
+        "rmse": 0.0009748793172121567,
+        "mae": 0.0002575280922583555,
+        "max_absolute_error": 0.005089309262635178
+      }
+    },
+    "0.0001": {
+      "temperature_K": {
+        "rmse": 14.654451693103391,
+        "mae": 6.0633163296033095,
+        "max_absolute_error": 93.17170080534697
+      },
+      "methane_fraction": {
+        "rmse": 0.012930931375483328,
+        "mae": 0.0034754130283768934,
+        "max_absolute_error": 0.09233980963242772
+      }
+    },
+    "0.00030000000000000003": {
+      "temperature_K": {
+        "rmse": 7.885296012405049,
+        "mae": 4.570186012361141,
+        "max_absolute_error": 45.681811589348854
+      },
+      "methane_fraction": {
+        "rmse": 0.0031650619257092586,
+        "mae": 0.00038362949954531583,
+        "max_absolute_error": 0.04989161209889337
+      }
+    },
+    "0.001": {
+      "temperature_K": {
+        "rmse": 6.470685353297643,
+        "mae": 4.468335904761072,
+        "max_absolute_error": 38.00796085781474
+      },
+      "methane_fraction": {
+        "rmse": 0.0009311694527230609,
+        "mae": 0.0001261858751063772,
+        "max_absolute_error": 0.013909482562590947
+      }
+    },
+    "0.005": {
+      "temperature_K": {
+        "rmse": 12.121148740769696,
+        "mae": 7.381495682850336,
+        "max_absolute_error": 51.927426760476465
+      },
+      "methane_fraction": {
+        "rmse": 0.004553935439533694,
+        "mae": 0.0007630130667816603,
+        "max_absolute_error": 0.04482643140324466
+      }
+    },
+    "0.01": {
+      "temperature_K": {
+        "rmse": 6.14186702785846,
+        "mae": 4.078852287458129,
+        "max_absolute_error": 21.53981857016379
+      },
+      "methane_fraction": {
+        "rmse": 2.4199479048658447e-116,
+        "mae": 5.54500074244293e-117,
+        "max_absolute_error": 1.4960816054336742e-115
+      }
+    }
+  },
+  "initial_max_error": [
+    1.1368683772161603e-13,
+    0.0
+  ],
+  "max_mean_energy_drift_K": 4.6220654266010115,
+  "boundary_loss": 1.7348577215211793e-27,
+  "symmetry_max_error": [
+    6.821210263296962e-13,
+    1.1102230246251565e-15
+  ],
+  "reference_refinement": {
+    "temperature_K": {
+      "rmse": 0.4590024422693503,
+      "mae": 0.055594514968861225,
+      "max_absolute_error": 91.32338405724158
+    },
+    "methane_fraction": {
+      "rmse": 0.000430706774803209,
+      "mae": 3.262831677419093e-05,
+      "max_absolute_error": 0.05926970689935607
+    }
+  },
+  "acceptance_checks": {
+    "temperature_rmse_below_30_K": true,
+    "methane_rmse_below_0_02": true,
+    "front_temperature_rmse_below_100_K": true,
+    "front_methane_rmse_below_0_1": true,
+    "energy_drift_below_30_K": true,
+    "maximum_temperature_error_below_200_K": true,
+    "maximum_methane_error_below_0_15": true
+  },
+  "passed": true
+}
