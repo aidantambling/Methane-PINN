@@ -312,6 +312,8 @@ The saved checkpoint was evaluated at **320,000 held-out coordinates** against a
 | Reaction-front RMSE | 22.51 K | 2.37 percentage points |
 | Maximum sampled absolute error | 199.19 K | 12.49 percentage points |
 
+<img width="2400" height="1050" alt="image" src="https://github.com/user-attachments/assets/3b74a135-7579-4849-9296-a79b8cecc294" />
+
 ### Interpretation and Limitations
 
 The reaction fronts are the hardest regions to predict. A small shift in where the model places a steep front can produce a large error at a single point, so the overall RMSE gives an incomplete picture.
