@@ -64,14 +64,14 @@ Dividing both sides by Δx and taking the limit as Δx → 0, we derive:
 ```math
 \rho c_p\frac{\partial T}{\partial t}
 = -\frac{\partial q}{\partial x}+S
-\tag{1}
+\qquad (1)
 ```
 
 Fourier's law of heat conduction dictates that heat flows from hotter regions to colder regions, with constant κ representing thermal conductivity.
 
 ```math
 q=-\kappa\frac{\partial T}{\partial x}
-\tag{2}
+\qquad (2)
 ```
 
 Differentiating with respect to x:
@@ -88,7 +88,7 @@ Substituting into our equation for conservation of energy (1):
 ```math
 \rho c_p\frac{\partial T}{\partial t}
 = \kappa\frac{\partial^2 T}{\partial x^2}+S
-\tag{3}
+\qquad (3)
 ```
 
 ### Conservation of Methane
@@ -107,7 +107,7 @@ And:
 
 ```math
 \frac{\partial C}{\partial t}=-k(T)C
-\tag{4}
+\qquad (4)
 ```
 
 If Y is the fraction of initial methane remaining, and C₀ is the initial methane concentration, then:
@@ -121,7 +121,7 @@ Differentiating with respect to time:
 ```math
 \frac{\partial Y}{\partial t}
 = \frac{1}{C_0}\frac{\partial C}{\partial t}
-\tag{5}
+\qquad (5)
 ```
 
 Substituting equation (4):
@@ -135,7 +135,7 @@ Or:
 
 ```math
 \frac{\partial Y}{\partial t}=-k(T)Y
-\tag{6}
+\qquad (6)
 ```
 
 ### Chemical Heat Generation
@@ -153,7 +153,7 @@ Multiplying by the volumetric heat capacity, the chemical energy generated per u
 
 ```math
 S=\rho c_p Qk(T)Y
-\tag{7}
+\qquad (7)
 ```
 
 Substituting equation (7) into equation (3), we have:
@@ -177,7 +177,7 @@ Defining thermal diffusivity as:
 
 ```math
 \alpha=\frac{\kappa}{\rho c_p}
-\tag{8}
+\qquad (8)
 ```
 
 We obtain the coupled system:
@@ -186,12 +186,12 @@ We obtain the coupled system:
 \frac{\partial T}{\partial t}
 = \alpha\frac{\partial^2 T}{\partial x^2}
 + Qk(T)Y
-\tag{9}
+\qquad (9)
 ```
 
 ```math
 \frac{\partial Y}{\partial t}=-k(T)Y
-\tag{10}
+\qquad (10)
 ```
 
 ### Arrhenius Reaction Kinetics
@@ -224,7 +224,7 @@ Substituting the Arrhenius equation yields our coupled governing differential eq
 = \alpha\frac{\partial^2 T}{\partial x^2}
 + QAe^{-\frac{E_a}{RT}}Y
 }
-\tag{11}
+\qquad (11)
 ```
 
 **Remaining methane fraction:**
@@ -234,7 +234,7 @@ Substituting the Arrhenius equation yields our coupled governing differential eq
 \frac{\partial Y}{\partial t}
 = -Ae^{-\frac{E_a}{RT}}Y
 }
-\tag{12}
+\qquad (12)
 ```
 
 ### Boundary Conditions
@@ -315,5 +315,7 @@ The saved checkpoint was evaluated at **320,000 held-out coordinates** against a
 ### Interpretation and Limitations
 
 The reaction fronts are the hardest regions to predict. A small shift in where the model places a steep front can produce a large error at a single point, so the overall RMSE gives an incomplete picture.
+
+The results quantify agreement with the numerical solver for this particular setup. Accuracy against physical combustion measurements or under different initial conditions remains untested.
 
 The results quantify agreement with the numerical solver for this particular setup. Accuracy against physical combustion measurements or under different initial conditions remains untested.
